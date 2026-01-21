@@ -9,14 +9,24 @@ POST http://127.0.0.1:8000/user/create
 content-type: application/json
 
 {
-  "name": "Mom",
-  "age": 15,
-  "subject": "Geography"
+  "username": "ndokask",
+  "password": "pndokask",
+  "subject": "Comp Science"
 }
 ###
 
-GET http://127.0.0.1:8000/users_by?age=12&subject=Maths
+GET http://127.0.0.1:8000/users_by?subject=Maths
 ###
 
 DELETE http://127.0.0.1:8000/user/delete/1
 ###
+
+PATCH http://127.0.0.1:8000/login/password?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuZG9rYXNrIn0.VhL6ISizGEk1D4X4nwMYJjxUMZ3IwoQtW6N_UHuRP0s
+content-type: application/json
+
+{
+  "old_password": "ndokasK",
+  "new_password": "ndokask"
+}
+
+
