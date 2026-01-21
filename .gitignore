@@ -1,4 +1,4 @@
 .idea
 .env
 .gitignore
-.github
+__pycache__/

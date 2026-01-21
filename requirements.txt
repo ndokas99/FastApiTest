@@ -4,3 +4,4 @@ sqlmodel~=0.0.31
 pyjwt~=2.4.0
 python-dotenv
 httpx
+argon2-cffi
